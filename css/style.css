@@ -1,0 +1,51 @@
+/* İstersen buraya özel stiller ekleyebilirsin */
+
+/* Örneğin footer her zaman sayfa altına yapışsın */
+body,
+html {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+
+.bg-gradient-red-gray {
+    background: linear-gradient(to bottom, #7f1d1d, #1f2937);
+    /* koyu kırmızıdan koyu griye */
+    color: white;
+}
+
+.section-divider {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 40px auto;
+    width: 80%;
+}
+
+
+.navbar-nav .nav-link {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    white-space: nowrap;
+    /* Link yazıları alt satıra geçmesin */
+}
+
+
+.navbar-brand img {
+    width: 35px;
+    margin-right: 6px;
+    flex-shrink: 0;
+}
+
+.navbar-brand {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
