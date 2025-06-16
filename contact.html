@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>İletişim - Gül Spor Kulübü</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Navbar (aynı diğer sayfalardaki gibi) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+                <img src="images/logo.jpg" alt="Gül Spor Kulübü" width="40" height="40" class="me-2" />
+                Gül Spor Kulübü
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Anasayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="educations.html">Eğitimler</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Ana içerik -->
+    <main class="flex-grow-1 bg-gradient-red-gray">
+        <section class="container my-5">
+            <h1 class="mb-4 text-center">İletişim</h1>
+            <p class="text-center mb-5">
+                Gül Spor Kulübü'ne ulaşmak için aşağıdaki bilgileri kullanabilirsiniz veya haritadan konumumuzu
+                görebilirsiniz.
+            </p>
+
+            <div class="row justify-content-center mb-5">
+                <div class="col-md-6">
+                    <h5>Adres:</h5>
+                    <p>Adres bilgisi buraya gelecek.</p>
+                    <h5>Telefon:</h5>
+                    <p>+90 555 123 45 67</p>
+                    <h5>Email:</h5>
+                    <p>info@gulsporkulubu.com</p>
+                </div>
+            </div>
+
+            <hr class="section-divider" />
+            <!-- Harita bölümü -->
+            <section class="map-section py-4">
+                <div class="container d-flex justify-content-center">
+                    <div class="ratio ratio-16x9" style="max-width:700px; width:100%;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3010.448957955117!2d28.604845500000003!3d41.0154327!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b55f007013fca9%3A0x642fb9521caba6fa!2zR8O8bCBTUE9SIEtVTFVCw5w!5e0!3m2!1str!2str!4v1750103719732!5m2!1str!2str"
+                            style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light text-center py-3 mt-auto">
+        &copy; 2025 Gül Spor Kulübü. Tüm hakları saklıdır.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

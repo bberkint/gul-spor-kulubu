@@ -49,3 +49,21 @@ main {
     overflow: hidden;
     text-overflow: ellipsis;
 }
+
+
+.navbar-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+
+.map-section .ratio {
+    max-width: 700px;
+    /* Maksimum genişlik */
+    margin: 0 auto;
+    /* Ortalamak için */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+}
